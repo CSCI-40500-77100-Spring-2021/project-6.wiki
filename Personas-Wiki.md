@@ -2,5 +2,5 @@
 
 ## Personas
 
-- User persona
+- [User persona](User persona)
 - Admin persona
