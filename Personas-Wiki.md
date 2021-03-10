@@ -2,5 +2,5 @@
 
 ## Personas
 
-- [[User Persona|User Persona]]
+- [[User Student Persona|User Student Persona]]
 - Admin persona
