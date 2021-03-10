@@ -20,10 +20,10 @@ So, he goes to the website and asks him to login either with his email or with h
 **User Stories**
 
 
-As a professor I want to have unlimited access to books because one I work in a field that constantly keep getting innovated.
+> * As a professor I want to have unlimited access to books because one I work in a field that constantly keep getting innovated.
 
-As a professor I want the system to link my google or apple account because it would be one less concern about a new username and password.
+* As a professor I want the system to link my google or apple account because it would be one less concern about a new username and                           password.
 
-As a lover of nature, I want to be able to also access my account and books through perhaps a tablet 
+* As a lover of nature, I want to be able to also access my account and books through perhaps a tablet 
 
-As a professor I want the system to keep my books in a playlist for easy access 
+* As a professor I want the system to keep my books in a playlist for easy access 
