@@ -3,4 +3,4 @@
 ## Personas
 
 - [[User Student Persona|User Student Persona]]
-- Admin persona
+- [[Admin Persona|Admin Persona]]
