@@ -5,9 +5,13 @@ We have used it as a microservice to automate our API Endpoint testing, by writi
 To run the test scripts, first clone the repository, start up the docker engine, and run the command ```docker-compose up```.
 Then to run the tests for the API endpoints, you can either:
 1. Import it into the Postman client use the collection runner.
+
 2. Download newman, a CLI for Postman.
-```npm install -g newman```
-```newman run Maven.postman_collection.json```
+
+    ```npm install -g newman```
+
+    ```newman run Maven.postman_collection.json```
+
 A test report should appear in the command line.
 
 
